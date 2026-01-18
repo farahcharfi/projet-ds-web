@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Farah CHARFI</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <header>
+        <h1>Farah CHARFI</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Évènements</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="clubs.html">Clubs</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Contactez-moi</h2>
+            <p style="text-align: center; color: var(--text-medium); margin-bottom: 2rem;">
+                N'hésitez pas à me contacter pour toute question ou opportunité de collaboration.
+            </p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" name="email" placeholder="votre.email@exemple.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Votre message..." required></textarea>
+                </div>
+
+                <button type="submit">Envoyer le message</button>
+            </form>
+            <p id="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Farah CHARFI.</p>
+    </footer>
+
+    <!-- JS séparé -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

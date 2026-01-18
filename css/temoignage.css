@@ -1,0 +1,84 @@
+/* ===== TEMOIGNAGE PAGE ===== */
+
+section {
+    background: var(--bg-primary);
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: var(--gradient-primary);
+    border-radius: 2px;
+}
+
+/* Témoignage */
+.temoignage-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.temoignage-content p {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--text-medium);
+    margin-bottom: 2rem;
+}
+
+.temoignage-link {
+    display: inline-block;
+    margin-top: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.temoignage-link:hover {
+    transform: scale(1.1);
+}
+
+.icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-md);
+}
+
+.icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    section {
+        padding: 1.5rem;
+    }
+
+    section h2 {
+        font-size: 1.75rem;
+    }
+
+    .temoignage-content p {
+        font-size: 1rem;
+    }
+}

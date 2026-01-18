@@ -1,0 +1,103 @@
+/* ===== INDEX PAGE ===== */
+
+/* Section bio */
+.bio {
+    background: var(--bg-primary);
+    padding: 3rem;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    box-shadow: var(--shadow-xl);
+    border: 1px solid var(--border-color);
+}
+
+.photo-profil {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid transparent;
+    background: var(--gradient-primary);
+    padding: 4px;
+    box-shadow: var(--shadow-lg);
+    transition: transform 0.3s ease;
+}
+
+.photo-profil:hover {
+    transform: scale(1.05) rotate(5deg);
+}
+
+.description h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.description p {
+    color: var(--text-medium);
+    font-size: 1.05rem;
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/* Réseaux sociaux */
+.social {
+    margin-top: 2rem;
+    text-align: center;
+    background: var(--bg-primary);
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+}
+
+.social h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.social a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-md);
+}
+
+.icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .bio {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .photo-profil {
+        width: 150px;
+        height: 150px;
+    }
+
+    .description h2 {
+        font-size: 1.5rem;
+    }
+}
